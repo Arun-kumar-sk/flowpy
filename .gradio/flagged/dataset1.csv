@@ -1,0 +1,17 @@
+Upload Flowchart Image,Generated Python Code,timestamp
+.gradio\flagged\Upload Flowchart Image\f2364465d4dcafbe17e1\primenumber.png,"python
+n = int(input(""Enter a number: ""))
+is_prime = True
+if n <= 1:
+    is_prime = False
+else:
+    i = 2
+    while i <= int((n**0.5)) +1:
+        if n % i == 0:
+            is_prime = False
+            break
+        i += 1
+if is_prime:
+    print(""It's prime"")
+else:
+    print(""Not a prime number"")",2025-08-06 19:59:01.653447

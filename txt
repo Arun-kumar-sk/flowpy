@@ -1,0 +1,57 @@
+GOOGLE_API_KEY = "AIzaSyCcpC4ozY1laqcKPVvZqSmLFe6QjM6KwvM"
+
+
+#pip install --upgrade google-generativeai
+
+
+
+# import tkinter as tk
+# from tkinter import filedialog, messagebox, scrolledtext
+# from PIL import Image
+# import google.generativeai as genai
+
+# # Set your Gemini API key
+# genai.configure(api_key="YOUR_API_KEY_HERE")
+
+# # Function to handle image upload and code generation
+# def generate_code():
+#     path = filedialog.askopenfilename(filetypes=[("Images", "*.png;*.jpg;*.jpeg")])
+#     if not path: return
+
+#     try:
+#         image = Image.open(path)
+#     except:
+#         messagebox.showerror("Error", "Couldn't open image.")
+#         return
+
+#     prompt = """
+#     Convert this flowchart image to clean Python code using the following rules:
+#     - Diamonds → if/else
+#     - Rectangles → assignments/functions
+#     - Parallelograms → input()/print()
+#     - Handle loops & flow correctly.
+#     Return only code. No extra explanation.
+#     """
+
+#     try:
+#         model = genai.GenerativeModel('gemini-1.5-flash-latest')
+#         result = model.generate_content([prompt, image])
+#         code = result.text.replace("```", "").strip()
+#     except Exception as e:
+#         messagebox.showerror("API Error", str(e))
+#         return
+
+#     output.delete("1.0", tk.END)
+#     output.insert(tk.END, code)
+
+# # GUI Setup
+# root = tk.Tk()
+# root.title("Flowchart to Python Code")
+# root.geometry("700x500")
+
+# tk.Label(root, text="Flowchart to Code Generator", font=("Helvetica", 16)).pack(pady=10)
+# tk.Button(root, text="Upload Image", command=generate_code, font=("Helvetica", 12), bg="green", fg="white").pack(pady=10)
+# output = scrolledtext.ScrolledText(root, font=("Courier", 12))
+# output.pack(expand=True, fill="both", padx=10, pady=10)
+
+# root.mainloop()
